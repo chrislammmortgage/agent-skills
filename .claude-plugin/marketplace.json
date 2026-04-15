@@ -74,6 +74,22 @@
       "version": "2.0.0"
     },
     {
+      "name": "marp-slides",
+      "source": "./skills/marp-slides",
+      "skills": "./",
+      "description": "Create, preview, and export Markdown-based slide decks with Marp (Markdown Presentation Ecosystem). Supports HTML, PDF, PPTX, and PNG output with themes, directives, and CI automation",
+      "keywords": [
+        "marp",
+        "slides",
+        "presentation",
+        "markdown",
+        "pdf",
+        "pptx"
+      ],
+      "category": "authoring",
+      "version": "2.0.0"
+    },
+    {
       "name": "apify-actor-commands",
       "description": "Commands for Apify Actor development workflow",
       "version": "2.0.0",

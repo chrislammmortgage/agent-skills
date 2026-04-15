@@ -16,6 +16,10 @@ A collection of AI agent skills for web scraping, data extraction, and Actor dev
 - **[Actorization](skills/apify-actorization/)** (`apify-actorization`) — convert existing projects into Apify Actors. Supports JS/TS (SDK), Python (async context manager), and any language (CLI wrapper).
 - **[Generate output schema](skills/apify-generate-output-schema/)** (`apify-generate-output-schema`) — generate output schemas (`dataset_schema.json`, `output_schema.json`, `key_value_store_schema.json`) for an Apify Actor by analyzing its source code.
 
+### Authoring
+
+- **[Marp slides](skills/marp-slides/)** (`marp-slides`) — create, preview, and export Markdown-based slide decks with Marp. Outputs HTML, PDF, PPTX, or PNG with themes, directives, and CI automation.
+
 ## Installation
 
 ```bash
